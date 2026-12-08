@@ -39,8 +39,8 @@ QPA:        - keeps track of number of quest points earned
 
 // Add Learning the Ropes to tileStack data
 
-window.tileStack = [["1","Cook's Assistant","Quest","Novice","Very Short","1"],["2","Demon Slayer","Quest","Novice","Short","3"],["3","The Restless Ghost","Quest","Novice","Short","1"],["4","Romeo & Juliet","Quest","Novice","Short","5"],["5","Sheep Shearer","Quest","Novice","Very Short","1"],["6","Shield of Arrav","Quest","Novice","Short","1"],["7","Ernest the Chicken","Quest","Novice","Very Short","4"],["8","Vampyre Slayer","Quest","Intermediate","Very Short","3"],["9","Imp Catcher","Quest","Novice","Short","1"],["10","Prince Ali Rescue","Quest","Novice","Short","3"],["11","Doric's Quest","Quest","Novice","Very Short","1"],["12","Black Knights' Fortress","Quest","Intermediate","Very Short","3"],["13","Witch's Potion","Quest","Novice","Very Short","1"],["14","The Knight's Sword","Quest","Intermediate","Short","1"],["15","Goblin Diplomacy","Quest","Novice","Very Short","5"],["16","Pirate's Treasure","Quest","Novice","Very Short","2"],["17","Dragon Slayer","Quest","Experienced","Medium","2"],["18","Druidic Ritual","Quest","Novice","Very Short","4"],["19","Lost City","Quest","Intermediate","Short","3"],["20","Witch's House","Quest","Intermediate","Very Short","4"],["21","Merlin's Crystal","Quest","Intermediate","Short","6"],["22","Heroes' Quest","Quest","Experienced","Medium","1"],["23","Scorpion Catcher","Quest","Intermediate","Short","1"],["24","Family Crest","Quest","Experienced","Medium","1"],["25","Tribal Totem","Quest","Intermediate","Very Short","1"],["26","Fishing Contest","Quest","Novice","Very Short","1"],["27","Monk's Friend","Quest","Novice","Very Short","1"],["28","Temple of Ikov","Quest","Intermediate","Medium","1"],["29","Clock Tower","Quest","Novice","Very Short","1"],["30","Holy Grail","Quest","Intermediate","Short","2"],["31","Tree Gnome Village","Quest","Intermediate","Short","2"],["32","Fight Arena","Quest","Intermediate","Short","2"],["33","Hazeel Cult","Quest","Novice","Very Short","1"],["34","Sheep Herder","Quest","Novice","Short","4"],["35","Plague City","Quest","Novice","Very Short","1"],["36","Sea Slug","Quest","Intermediate","Short","1"],["37","Waterfall Quest","Quest","Intermediate","Short","1"],["38","Biohazard","Quest","Novice","Short","3"],["39","Jungle Potion","Quest","Novice","Short","1"],["40","The Grand Tree","Quest","Intermediate","Medium","5"],["41","Shilo Village","Quest","Intermediate","Medium","2"],["42","Underground Pass","Quest","Experienced","Long","5"],["43","Observatory Quest","Quest","Intermediate","Short","2"],["44","The Tourist Trap","Quest","Intermediate","Medium","2"],["45","Watchtower","Quest","Intermediate","Medium","4"],["46","Dwarf Cannon","Quest","Novice","Short","1"],["47","Murder Mystery","Quest","Novice","Short","3"],["48","The Dig Site","Quest","Intermediate","Medium","2"],["49","Gertrude's Cat","Quest","Novice","Very Short","1"],["50","Legends' Quest","Quest","Master","Long","4"],["51","Rune Mysteries","Quest","Novice","Short","1"],["52","Big Chompy Bird Hunting","Quest","Intermediate","Short","2"],["53","Elemental Workshop","Quest","Novice","Very Short","1"],["54","Priest in Peril","Quest","Novice","Short","1"],["55","Nature Spirit","Quest","Intermediate","Short","2"],["56","Death Plateau","Quest","Novice","Short","1"],["57","Troll Stronghold","Quest","Intermediate","Short","1"],["58","Tai Bwo Wannai Trio","Quest","Intermediate","Medium","2"],["59","Regicide","Quest","Experienced","Long","3"],["60","Eadgar's Ruse","Quest","Intermediate","Medium","1"],["61","Shades of Mort'ton","Quest","Intermediate","Short","3"],["62","The Fremennik Trials","Quest","Intermediate","Medium","3"],["63","Horror from the Deep","Quest","Intermediate","Short","2"],["64","Throne of Miscellania","Quest","Experienced","Medium","1"],["65","Monkey Madness","Quest","Master","Long","3"],["66","Haunted Mine","Quest","Experienced","Short","2"],["67","Troll Romance","Quest","Intermediate","Short","2"],["68","In Search of the Myreque","Quest","Intermediate","Short","2"],["69","Creature of Fenkenstrain","Quest","Intermediate","Medium","2"],["70","Roving Elves","Quest","Experienced","Short","1"],["71","Ghosts Ahoy","Quest","Intermediate","Medium","2"],["72","One Small Favour","Quest","Experienced","Long","2"],["73","Mountain Daughter","Quest","Intermediate","Medium","2"],["74","Between a Rock...","Quest","Experienced","Medium","2"],["75","The Feud","Quest","Intermediate","Medium","1"],["76","The Golem","Quest","Intermediate","Short","1"],["77","Desert Treasure","Quest","Master","Long","3"],["78","Icthlarin's Little Helper","Quest","Intermediate","Medium","2"],["79","Tears of Guthix","Quest","Intermediate","Very Short","1"],["80","Zogre Flesh Eaters","Quest","Intermediate","Short","1"],["81","The Lost Tribe","Quest","Intermediate","Short","1"],["82","The Giant Dwarf","Quest","Intermediate","Medium","2"],["83","Recruitment Drive","Quest","Novice","Short","1"],["84","Mourning's End Part I","Quest","Master","Medium","2"],["85","Forgettable Tale...","Quest","Intermediate","Long","2"],["86","Garden of Tranquillity","Quest","Intermediate","Long","2"],["87","A Tail of Two Cats","Quest","Intermediate","Medium","2"],["88","Wanted!","Quest","Intermediate","Medium","1"],["89","Mourning's End Part II","Quest","Master","Long","2"],["90","Rum Deal","Quest","Experienced","Medium","2"],["91","Shadow of the Storm","Quest","Intermediate","Medium","1"],["92","Making History","Quest","Intermediate","Short","3"],["93","Ratcatchers","Quest","Intermediate","Medium","2"],["94","Spirits of the Elid","Quest","Intermediate","Short","2"],["95","Devious Minds","Quest","Experienced","Short","1"],["96","The Hand in the Sand","Quest","Intermediate","Short","1"],["97","Enakhra's Lament","Quest","Experienced","Medium","2"],["98","Cabin Fever","Quest","Experienced","Short","2"],["99","Fairytale I: Growing Pains","Quest","Intermediate","Medium","2"],["100","Recipe for Disaster: Another Cook's Quest","Quest","Special","Short","1"],["101","In Aid of the Myreque","Quest","Intermediate","Medium","2"],["102","A Soul's Bane","Quest","Intermediate","Short","1"],["103","Rag and Bone Man","Quest","Novice","Short","1"],["104","Swan Song","Quest","Master","Medium","2"],["105","Royal Trouble","Quest","Experienced","Medium","1"],["106","Death to the Dorgeshuun","Quest","Intermediate","Medium","1"],["107","Fairytale II: Cure a Queen","Quest","Experienced","Medium","2"],["108","Lunar Diplomacy","Quest","Experienced","Long","2"],["109","The Eyes of Glouphrie","Quest","Intermediate","Medium","2"],["110","Darkness of Hallowvale","Quest","Experienced","Long","2"],["111","The Slug Menace","Quest","Intermediate","Medium","1"],["112","Elemental Workshop II","Quest","Intermediate","Short","1"],["113","My Arm's Big Adventure","Quest","Experienced","Medium","1"],["114","Enlightened Journey","Quest","Intermediate","Short","1"],["115","Eagles' Peak","Quest","Novice","Short","2"],["116","Animal Magnetism","Quest","Intermediate","Medium","1"],["117","Contact!","Quest","Experienced","Short","1"],["118","Cold War","Quest","Intermediate","Medium","1"],["119","The Fremennik Isles","Quest","Experienced","Medium","1"],["120","Tower of Life","Quest","Novice","Medium","2"],["121","The Great Brain Robbery","Quest","Experienced","Medium","2"],["122","What Lies Below","Quest","Intermediate","Short","1"],["123","Olaf's Quest","Quest","Intermediate","Short","1"],["124","Another Slice of H.A.M.","Quest","Intermediate","Short","1"],["125","Dream Mentor","Quest","Master","Medium","2"],["126","Grim Tales","Quest","Master","Medium","1"],["127","King's Ransom","Quest","Experienced","Medium","1"],["128","Monkey Madness II","Quest","Grandmaster","Very Long","4"],["129","Misthalin Mystery","Quest","Novice","Short","1"],["130","Client of Kourend","Quest","Novice","Short","1"],["131","Rag and Bone Man II","Quest","Experienced","Medium","1"],["132","Bone Voyage","Quest","Intermediate","Short","1"],["133","The Queen of Thieves","Quest","Intermediate","Very Short","1"],["134","The Depths of Despair","Quest","Intermediate","Short","1"],["135","The Corsair Curse","Quest","Intermediate","Short","2"],["136","Dragon Slayer II","Quest","Grandmaster","Very Long","5"],["137","Tale of the Righteous","Quest","Intermediate","Short","1"],["138","A Taste of Hope","Quest","Experienced","Medium","1"],["139","Making Friends with My Arm","Quest","Master","Medium","2"],["140","The Forsaken Tower","Quest","Intermediate","Short","1"],["141","The Ascent of Arceuus","Quest","Intermediate","Short","1"],["142","X Marks the Spot","Quest","Novice","Very Short","1"],["143","Song of the Elves","Quest","Grandmaster","Very Long","4"],["144","The Fremennik Exiles","Quest","Master","Medium","2"],["145","Sins of the Father","Quest","Master","Long","2"],["146","A Porcine of Interest","Quest","Novice","Very Short","1"],["147","Getting Ahead","Quest","Intermediate","Short","1"],["148","Below Ice Mountain","Quest","Novice","Short","1"],["149","A Night at the Theatre","Quest","Master","Medium","2"],["150","A Kingdom Divided","Quest","Experienced","Long","2"],["151","Land of the Goblins","Quest","Experienced","Medium","2"],["152","Temple of the Eye","Quest","Intermediate","Short","1"],["153","Beneath Cursed Sands","Quest","Master","Medium","2"],["154","Sleeping Giants","Quest","Intermediate","Very Short","1"],["155","The Garden of Death","Quest","Intermediate","Short","1"],["156","Secrets of the North","Quest","Master","Medium","2"],["157","Desert Treasure II","Quest","Grandmaster","Very Long","5"],["158","The Path of Glouphrie","Quest","Experienced","Medium","2"],["159","Children of the Sun","Quest","Novice","Very Short","1"],["160","Defender of Varrock","Quest","Experienced","Medium","2"],["161","Twilight's Promise","Quest","Intermediate","Short","1"],["162","At First Light","Quest","Intermediate","Short","1"],["163","Perilous Moons","Quest","Master","Medium","2"],["164","The Ribbiting Tale of a Lily Pad Labour Dispute","Quest","Novice","Very Short","1"],["165","While Guthix Sleeps","Quest","Grandmaster","Very Long","5"],["166","The Heart of Darkness","Quest","Experienced","Medium","2"],["167","Death on the Isle","Quest","Intermediate","Medium","2"],["168","Meat and Greet","Quest","Experienced","Short","1"],["169","Ethically Acquired Antiquities","Quest","Novice","Short","1"],["170","The Curse of Arrav","Quest","Master","Medium","2"],["171","The Final Dawn","Quest","Master","Long","3"],["172","Shadows of Custodia","Quest","Experienced","Short","2"],["173","Scrambled!","Quest","Intermediate","Short","1"],["174","Pandemonium","Quest","Novice","Short","1"],["175","Prying Times","Quest","Intermediate","Short","1"],["176","Current Affairs","Quest","Novice","Short","1"],["177","Troubled Tortugans","Quest","Experienced","Medium","1"],["178","The Ides of Milk","Quest","Novice","Short","1"],["179","The Red Reef","Quest","Intermediate","Medium","2"],["180","Alfred Grimhand's Barcrawl","Miniquest","Novice","Medium","0"],["181","Barbarian Training","Miniquest","Experienced","Medium","0"],["182","Bear Your Soul","Miniquest","Intermediate","Short","0"],["183","Curse of the Empty Lord","Miniquest","Experienced","Medium","0"],["184","Daddy's Home","Quest","Novice","Short","1"],["185","The Enchanted Key","Miniquest","Intermediate","Medium","0"],["186","Enter the Abyss","Miniquest","Intermediate","Very Short","0"],["187","Family Pest","Miniquest","Intermediate","Short","0"],["188","The Frozen Door","Miniquest","Master","Short","0"],["189","The General's Shadow","Miniquest","Experienced","Medium","0"],["190","His Faithful Servants","Miniquest","Experienced","Very Short","0"],["191","Hopespear's Will","Miniquest","Master","Short","0"],["192","In Search of Knowledge","Miniquest","Experienced","Medium","0"],["193","Into the Tombs","Miniquest","Master","Medium","0"],["194","Lair of Tarn Razorlor","Miniquest","Experienced","Medium","0"],["195","Mage Arena I","Miniquest","Experienced","Short","0"],["196","Mage Arena II","Miniquest","Master","Medium","0"],["197","Natural History","Miniquest","Novice","Very Short","0"],["198","Skippy and the Mogres","Miniquest","Novice","Very Short","0"],["199","Vale Totems","Miniquest","Novice","Very Short","0"],["200","Woodwork","Resource","I ","","0"],["201","Woodwork","Resource","II","","0"],["202","Woodwork","Resource","III","","0"],["203","Woodwork","Resource","IV","","0"],["204","Woodwork","Resource","V","","0"],["205","Woodwork","Resource","VI","","0"],["206","Woodwork","Resource","VII","","0"],["207","Metallurgy","Resource","I ","","0"],["208","Metallurgy","Resource","II","","0"],["209","Metallurgy","Resource","III","","0"],["210","Metallurgy","Resource","IV","","0"],["211","Metallurgy","Resource","V","","0"],["212","Metallurgy","Resource","VI","","0"],["213","Metallurgy","Resource","VII","","0"],["214","Fish ","Resource","I ","","0"],["215","Fish ","Resource","II","","0"],["216","Fish ","Resource","III","","0"],["217","Fish ","Resource","IV","","0"],["218","Fish ","Resource","V","","0"],["219","Fish ","Resource","VI","","0"],["220","Fish ","Resource","VII","","0"],["221","Flora","Resource","I ","","0"],["222","Flora","Resource","II","","0"],["223","Flora","Resource","III","","0"],["224","Flora","Resource","IV","","0"],["225","Flora","Resource","V","","0"],["226","Flora","Resource","VI","","0"],["227","Flora","Resource","VII","","0"],["228","Fauna","Resource","I ","","0"],["229","Fauna","Resource","II","","0"],["230","Fauna","Resource","III","","0"],["231","Fauna","Resource","IV","","0"],["232","Fauna","Resource","V","","0"],["233","Fauna","Resource","VI","","0"],["234","Fauna","Resource","VII","","0"],["235","Runic","Resource","I ","","0"],["236","Runic","Resource","II","","0"],["237","Runic","Resource","III","","0"],["238","Runic","Resource","IV","","0"],["239","Runic","Resource","V","","0"],["240","Runic","Resource","VI","","0"],["241","Runic","Resource","VII","","0"],["242","Homestead","Resource","I ","","0"],["243","Homestead","Resource","II","","0"],["244","Homestead","Resource","III","","0"],["245","Homestead","Resource","IV","","0"],["246","Homestead","Resource","V","","0"],["247","Homestead","Resource","VI","","0"],["248","Homestead","Resource","VII","","0"],["249","Seastead","Resource","I ","","0"],["250","Seastead","Resource","II","","0"],["251","Seastead","Resource","III","","0"],["252","Seastead","Resource","IV","","0"],["253","Seastead","Resource","V","","0"],["254","Seastead","Resource","VI","","0"],["255","Seastead","Resource","VII","","0"],["256","Mischief","Resource","I ","","0"],["257","Mischief","Resource","II","","0"],["258","Mischief","Resource","III","","0"],["259","Mischief","Resource","IV","","0"],["260","Mischief","Resource","V","","0"],["261","Mischief","Resource","VI","","0"],["262","Mischief","Resource","VII","","0"],["263","Swiftness","Resource","I ","","0"],["264","Swiftness","Resource","II","","0"],["265","Swiftness","Resource","III","","0"],["266","Swiftness","Resource","IV","","0"],["267","Swiftness","Resource","V","","0"],["268","Swiftness","Resource","VI","","0"],["269","Swiftness","Resource","VII","","0"],["270","Mortis","Resource","I ","","0"],["271","Mortis","Resource","II","","0"],["272","Mortis","Resource","III","","0"],["273","Mortis","Resource","IV","","0"],["274","Mortis","Resource","V","","0"],["275","Mortis","Resource","VI","","0"],["276","Mortis","Resource","VII","","0"],["277","Ardougne","Diary","Easy","","0"],["278","Ardougne","Diary","Medium","","0"],["279","Ardougne","Diary","Hard","","0"],["280","Ardougne","Diary","Elite","","0"],["281","Desert","Diary","Easy","","0"],["282","Desert","Diary","Medium","","0"],["283","Desert","Diary","Hard","","0"],["284","Desert","Diary","Elite","","0"],["285","Falador","Diary","Easy","","0"],["286","Falador","Diary","Medium","","0"],["287","Falador","Diary","Hard","","0"],["288","Falador","Diary","Elite","","0"],["289","Fremennik","Diary","Easy","","0"],["290","Fremennik","Diary","Medium","","0"],["291","Fremennik","Diary","Hard","","0"],["292","Fremennik","Diary","Elite","","0"],["293","Kandarin","Diary","Easy","","0"],["294","Kandarin","Diary","Medium","","0"],["295","Kandarin","Diary","Hard","","0"],["296","Kandarin","Diary","Elite","","0"],["297","Karamja","Diary","Easy","","0"],["298","Karamja","Diary","Medium","","0"],["299","Karamja","Diary","Hard","","0"],["300","Karamja","Diary","Elite","","0"],["301","Kourend & Kebos","Diary","Easy","","0"],["302","Kourend & Kebos","Diary","Medium","","0"],["303","Kourend & Kebos","Diary","Hard","","0"],["304","Kourend & Kebos","Diary","Elite","","0"],["305","Lumbridge & Draynor","Diary","Easy","","0"],["306","Lumbridge & Draynor","Diary","Medium","","0"],["307","Lumbridge & Draynor","Diary","Hard","","0"],["308","Lumbridge & Draynor","Diary","Elite","","0"],["309","Morytania","Diary","Easy","","0"],["310","Morytania","Diary","Medium","","0"],["311","Morytania","Diary","Hard","","0"],["312","Morytania","Diary","Elite","","0"],["313","Varrock","Diary","Easy","","0"],["314","Varrock","Diary","Medium","","0"],["315","Varrock","Diary","Hard","","0"],["316","Varrock","Diary","Elite","","0"],["317","Western Provinces","Diary","Easy","","0"],["318","Western Provinces","Diary","Medium","","0"],["319","Western Provinces","Diary","Hard","","0"],["320","Western Provinces","Diary","Elite","","0"],["321","Wilderness","Diary","Easy","","0"],["322","Wilderness","Diary","Medium","","0"],["323","Wilderness","Diary","Hard","","0"],["324","Wilderness","Diary","Elite","","0"],["325","Blood Moon Rises","Quest","Grandmaster","Very long","5"],["326","Fallen from Grace","Quest","Experienced","Short","2"],["327", "A Ruff Situation", "Quest", "Novice", "Short", "1"],["328", "Crab Quest", "Quest", "Intermediate", "Short", "1"],["329", "Recipe for Disaster: Goblin Generals", "Quest", "Special", "Short", "1"], ["330", "Recipe for Disaster: Mountain Dwarf", "Quest", "Special", "Short", "1"], ["331", "Recipe for Disaster: Pirate Pete", "Quest", "Special", "Medium", "1"], ["332", "Recipe for Disaster: Lumbridge Guide", "Quest", "Special", "Short", "1"], ["333", "Recipe for Disaster: Evil Dave", "Quest", "Special", "Medium", "1"], ["334", "Recipe for Disaster: Skrach Uglogwee", "Quest", "Special", "Medium", "1"], ["335", "Recipe for Disaster: Sir Amik Varze", "Quest", "Special", "Medium", "1"], ["336", "Recipe for Disaster: King Awowogei", "Quest", "Special", "Long", "1"], ["337", "Recipe for Disaster: Culinaromancer", "Quest", "Special", "Short", "1"], ["338", "Mudfoot's Big Adventure", "Quest", "Novice", "Very Short", "1"], ["339", "The Writing's on the Wall", "Quest", "Intermediate", "Short", "1"], ["340", "The Birds and The Wasps", "Quest", "Novice", "Short", "1"], ["341", "A Shell of a Friend", "Quest", "Intermediate", "Very Short", "2"], ["342", "A New Leaf", "Quest", "Intermediate", "Short", "2"], ["343", "Rag and Bone Man III", "Quest", "Experienced", "Medium", "3"]]
-window.tileStack.unshift(["0", "Learning the Ropes", "Quest", "Novice", "Very short", "0"]);
+window.tileStack = [["1","Cook's Assistant","Quest","Novice","Very Short","1"],["2","Demon Slayer","Quest","Novice","Short","3"],["3","The Restless Ghost","Quest","Novice","Short","1"],["4","Romeo & Juliet","Quest","Novice","Short","5"],["5","Sheep Shearer","Quest","Novice","Very Short","1"],["6","Shield of Arrav","Quest","Novice","Short","1"],["7","Ernest the Chicken","Quest","Novice","Very Short","4"],["8","Vampyre Slayer","Quest","Intermediate","Very Short","3"],["9","Imp Catcher","Quest","Novice","Short","1"],["10","Prince Ali Rescue","Quest","Novice","Short","3"],["11","Doric's Quest","Quest","Novice","Very Short","1"],["12","Black Knights' Fortress","Quest","Intermediate","Very Short","3"],["13","Witch's Potion","Quest","Novice","Very Short","1"],["14","The Knight's Sword","Quest","Intermediate","Short","1"],["15","Goblin Diplomacy","Quest","Novice","Very Short","5"],["16","Pirate's Treasure","Quest","Novice","Very Short","2"],["17","Dragon Slayer","Quest","Experienced","Medium","2"],["18","Druidic Ritual","Quest","Novice","Very Short","4"],["19","Lost City","Quest","Intermediate","Short","3"],["20","Witch's House","Quest","Intermediate","Very Short","4"],["21","Merlin's Crystal","Quest","Intermediate","Short","6"],["22","Heroes' Quest","Quest","Experienced","Medium","1"],["23","Scorpion Catcher","Quest","Intermediate","Short","1"],["24","Family Crest","Quest","Experienced","Medium","1"],["25","Tribal Totem","Quest","Intermediate","Very Short","1"],["26","Fishing Contest","Quest","Novice","Very Short","1"],["27","Monk's Friend","Quest","Novice","Very Short","1"],["28","Temple of Ikov","Quest","Intermediate","Medium","1"],["29","Clock Tower","Quest","Novice","Very Short","1"],["30","Holy Grail","Quest","Intermediate","Short","2"],["31","Tree Gnome Village","Quest","Intermediate","Short","2"],["32","Fight Arena","Quest","Intermediate","Short","2"],["33","Hazeel Cult","Quest","Novice","Very Short","1"],["34","Sheep Herder","Quest","Novice","Short","4"],["35","Plague City","Quest","Novice","Very Short","1"],["36","Sea Slug","Quest","Intermediate","Short","1"],["37","Waterfall Quest","Quest","Intermediate","Short","1"],["38","Biohazard","Quest","Novice","Short","3"],["39","Jungle Potion","Quest","Novice","Short","1"],["40","The Grand Tree","Quest","Intermediate","Medium","5"],["41","Shilo Village","Quest","Intermediate","Medium","2"],["42","Underground Pass","Quest","Experienced","Long","5"],["43","Observatory Quest","Quest","Intermediate","Short","2"],["44","The Tourist Trap","Quest","Intermediate","Medium","2"],["45","Watchtower","Quest","Intermediate","Medium","4"],["46","Dwarf Cannon","Quest","Novice","Short","1"],["47","Murder Mystery","Quest","Novice","Short","3"],["48","The Dig Site","Quest","Intermediate","Medium","2"],["49","Gertrude's Cat","Quest","Novice","Very Short","1"],["50","Legends' Quest","Quest","Master","Long","4"],["51","Rune Mysteries","Quest","Novice","Short","1"],["52","Big Chompy Bird Hunting","Quest","Intermediate","Short","2"],["53","Elemental Workshop","Quest","Novice","Very Short","1"],["54","Priest in Peril","Quest","Novice","Short","1"],["55","Nature Spirit","Quest","Intermediate","Short","2"],["56","Death Plateau","Quest","Novice","Short","1"],["57","Troll Stronghold","Quest","Intermediate","Short","1"],["58","Tai Bwo Wannai Trio","Quest","Intermediate","Medium","2"],["59","Regicide","Quest","Experienced","Long","3"],["60","Eadgar's Ruse","Quest","Intermediate","Medium","1"],["61","Shades of Mort'ton","Quest","Intermediate","Short","3"],["62","The Fremennik Trials","Quest","Intermediate","Medium","3"],["63","Horror from the Deep","Quest","Intermediate","Short","2"],["64","Throne of Miscellania","Quest","Experienced","Medium","1"],["65","Monkey Madness","Quest","Master","Long","3"],["66","Haunted Mine","Quest","Experienced","Short","2"],["67","Troll Romance","Quest","Intermediate","Short","2"],["68","In Search of the Myreque","Quest","Intermediate","Short","2"],["69","Creature of Fenkenstrain","Quest","Intermediate","Medium","2"],["70","Roving Elves","Quest","Experienced","Short","1"],["71","Ghosts Ahoy","Quest","Intermediate","Medium","2"],["72","One Small Favour","Quest","Experienced","Long","2"],["73","Mountain Daughter","Quest","Intermediate","Medium","2"],["74","Between a Rock...","Quest","Experienced","Medium","2"],["75","The Feud","Quest","Intermediate","Medium","1"],["76","The Golem","Quest","Intermediate","Short","1"],["77","Desert Treasure","Quest","Master","Long","3"],["78","Icthlarin's Little Helper","Quest","Intermediate","Medium","2"],["79","Tears of Guthix","Quest","Intermediate","Very Short","1"],["80","Zogre Flesh Eaters","Quest","Intermediate","Short","1"],["81","The Lost Tribe","Quest","Intermediate","Short","1"],["82","The Giant Dwarf","Quest","Intermediate","Medium","2"],["83","Recruitment Drive","Quest","Novice","Short","1"],["84","Mourning's End Part I","Quest","Master","Medium","2"],["85","Forgettable Tale...","Quest","Intermediate","Long","2"],["86","Garden of Tranquillity","Quest","Intermediate","Long","2"],["87","A Tail of Two Cats","Quest","Intermediate","Medium","2"],["88","Wanted!","Quest","Intermediate","Medium","1"],["89","Mourning's End Part II","Quest","Master","Long","2"],["90","Rum Deal","Quest","Experienced","Medium","2"],["91","Shadow of the Storm","Quest","Intermediate","Medium","1"],["92","Making History","Quest","Intermediate","Short","3"],["93","Ratcatchers","Quest","Intermediate","Medium","2"],["94","Spirits of the Elid","Quest","Intermediate","Short","2"],["95","Devious Minds","Quest","Experienced","Short","1"],["96","The Hand in the Sand","Quest","Intermediate","Short","1"],["97","Enakhra's Lament","Quest","Experienced","Medium","2"],["98","Cabin Fever","Quest","Experienced","Short","2"],["99","Fairytale I: Growing Pains","Quest","Intermediate","Medium","2"],["100","Recipe for Disaster: Another Cook's Quest","Quest","Special","Short","1"],["101","In Aid of the Myreque","Quest","Intermediate","Medium","2"],["102","A Soul's Bane","Quest","Intermediate","Short","1"],["103","Rag and Bone Man","Quest","Novice","Short","1"],["104","Swan Song","Quest","Master","Medium","2"],["105","Royal Trouble","Quest","Experienced","Medium","1"],["106","Death to the Dorgeshuun","Quest","Intermediate","Medium","1"],["107","Fairytale II: Cure a Queen","Quest","Experienced","Medium","2"],["108","Lunar Diplomacy","Quest","Experienced","Long","2"],["109","The Eyes of Glouphrie","Quest","Intermediate","Medium","2"],["110","Darkness of Hallowvale","Quest","Experienced","Long","2"],["111","The Slug Menace","Quest","Intermediate","Medium","1"],["112","Elemental Workshop II","Quest","Intermediate","Short","1"],["113","My Arm's Big Adventure","Quest","Experienced","Medium","1"],["114","Enlightened Journey","Quest","Intermediate","Short","1"],["115","Eagles' Peak","Quest","Novice","Short","2"],["116","Animal Magnetism","Quest","Intermediate","Medium","1"],["117","Contact!","Quest","Experienced","Short","1"],["118","Cold War","Quest","Intermediate","Medium","1"],["119","The Fremennik Isles","Quest","Experienced","Medium","1"],["120","Tower of Life","Quest","Novice","Medium","2"],["121","The Great Brain Robbery","Quest","Experienced","Medium","2"],["122","What Lies Below","Quest","Intermediate","Short","1"],["123","Olaf's Quest","Quest","Intermediate","Short","1"],["124","Another Slice of H.A.M.","Quest","Intermediate","Short","1"],["125","Dream Mentor","Quest","Master","Medium","2"],["126","Grim Tales","Quest","Master","Medium","1"],["127","King's Ransom","Quest","Experienced","Medium","1"],["128","Monkey Madness II","Quest","Grandmaster","Very Long","4"],["129","Misthalin Mystery","Quest","Novice","Short","1"],["130","Client of Kourend","Quest","Novice","Short","1"],["131","Rag and Bone Man II","Quest","Experienced","Medium","1"],["132","Bone Voyage","Quest","Intermediate","Short","1"],["133","The Queen of Thieves","Quest","Intermediate","Very Short","1"],["134","The Depths of Despair","Quest","Intermediate","Short","1"],["135","The Corsair Curse","Quest","Intermediate","Short","2"],["136","Dragon Slayer II","Quest","Grandmaster","Very Long","5"],["137","Tale of the Righteous","Quest","Intermediate","Short","1"],["138","A Taste of Hope","Quest","Experienced","Medium","1"],["139","Making Friends with My Arm","Quest","Master","Medium","2"],["140","The Forsaken Tower","Quest","Intermediate","Short","1"],["141","The Ascent of Arceuus","Quest","Intermediate","Short","1"],["142","X Marks the Spot","Quest","Novice","Very Short","1"],["143","Song of the Elves","Quest","Grandmaster","Very Long","4"],["144","The Fremennik Exiles","Quest","Master","Medium","2"],["145","Sins of the Father","Quest","Master","Long","2"],["146","A Porcine of Interest","Quest","Novice","Very Short","1"],["147","Getting Ahead","Quest","Intermediate","Short","1"],["148","Below Ice Mountain","Quest","Novice","Short","1"],["149","A Night at the Theatre","Quest","Master","Medium","2"],["150","A Kingdom Divided","Quest","Experienced","Long","2"],["151","Land of the Goblins","Quest","Experienced","Medium","2"],["152","Temple of the Eye","Quest","Intermediate","Short","1"],["153","Beneath Cursed Sands","Quest","Master","Medium","2"],["154","Sleeping Giants","Quest","Intermediate","Very Short","1"],["155","The Garden of Death","Quest","Intermediate","Short","1"],["156","Secrets of the North","Quest","Master","Medium","2"],["157","Desert Treasure II","Quest","Grandmaster","Very Long","5"],["158","The Path of Glouphrie","Quest","Experienced","Medium","2"],["159","Children of the Sun","Quest","Novice","Very Short","1"],["160","Defender of Varrock","Quest","Experienced","Medium","2"],["161","Twilight's Promise","Quest","Intermediate","Short","1"],["162","At First Light","Quest","Intermediate","Short","1"],["163","Perilous Moons","Quest","Master","Medium","2"],["164","The Ribbiting Tale of a Lily Pad Labour Dispute","Quest","Novice","Very Short","1"],["165","While Guthix Sleeps","Quest","Grandmaster","Very Long","5"],["166","The Heart of Darkness","Quest","Experienced","Medium","2"],["167","Death on the Isle","Quest","Intermediate","Medium","2"],["168","Meat and Greet","Quest","Experienced","Short","1"],["169","Ethically Acquired Antiquities","Quest","Novice","Short","1"],["170","The Curse of Arrav","Quest","Master","Medium","2"],["171","The Final Dawn","Quest","Master","Long","3"],["172","Shadows of Custodia","Quest","Experienced","Short","2"],["173","Scrambled!","Quest","Intermediate","Short","1"],["174","Pandemonium","Quest","Novice","Short","1"],["175","Prying Times","Quest","Intermediate","Short","1"],["176","Current Affairs","Quest","Novice","Short","1"],["177","Troubled Tortugans","Quest","Experienced","Medium","1"],["178","The Ides of Milk","Quest","Novice","Short","1"],["179","The Red Reef","Quest","Intermediate","Medium","2"],["180","Alfred Grimhand's Barcrawl","Miniquest","Novice","Medium","0"],["181","Barbarian Training","Miniquest","Experienced","Medium","0"],["182","Bear Your Soul","Miniquest","Intermediate","Short","0"],["183","Curse of the Empty Lord","Miniquest","Experienced","Medium","0"],["184","Daddy's Home","Quest","Novice","Short","1"],["185","The Enchanted Key","Miniquest","Intermediate","Medium","0"],["186","Enter the Abyss","Miniquest","Intermediate","Very Short","0"],["187","Family Pest","Miniquest","Intermediate","Short","0"],["188","The Frozen Door","Miniquest","Master","Short","0"],["189","The General's Shadow","Miniquest","Experienced","Medium","0"],["190","His Faithful Servants","Miniquest","Experienced","Very Short","0"],["191","Hopespear's Will","Miniquest","Master","Short","0"],["192","In Search of Knowledge","Miniquest","Experienced","Medium","0"],["193","Into the Tombs","Miniquest","Master","Medium","0"],["194","Lair of Tarn Razorlor","Miniquest","Experienced","Medium","0"],["195","Mage Arena I","Miniquest","Experienced","Short","0"],["196","Mage Arena II","Miniquest","Master","Medium","0"],["197","Natural History","Miniquest","Novice","Very Short","0"],["198","Skippy and the Mogres","Miniquest","Novice","Very Short","0"],["199","Vale Totems","Miniquest","Novice","Very Short","0"],["200","Woodwork","Resource","I ","","0"],["201","Woodwork","Resource","II","","0"],["202","Woodwork","Resource","III","","0"],["203","Woodwork","Resource","IV","","0"],["204","Woodwork","Resource","V","","0"],["205","Woodwork","Resource","VI","","0"],["206","Woodwork","Resource","VII","","0"],["207","Metallurgy","Resource","I ","","0"],["208","Metallurgy","Resource","II","","0"],["209","Metallurgy","Resource","III","","0"],["210","Metallurgy","Resource","IV","","0"],["211","Metallurgy","Resource","V","","0"],["212","Metallurgy","Resource","VI","","0"],["213","Metallurgy","Resource","VII","","0"],["214","Fish ","Resource","I ","","0"],["215","Fish ","Resource","II","","0"],["216","Fish ","Resource","III","","0"],["217","Fish ","Resource","IV","","0"],["218","Fish ","Resource","V","","0"],["219","Fish ","Resource","VI","","0"],["220","Fish ","Resource","VII","","0"],["221","Flora","Resource","I ","","0"],["222","Flora","Resource","II","","0"],["223","Flora","Resource","III","","0"],["224","Flora","Resource","IV","","0"],["225","Flora","Resource","V","","0"],["226","Flora","Resource","VI","","0"],["227","Flora","Resource","VII","","0"],["228","Fauna","Resource","I ","","0"],["229","Fauna","Resource","II","","0"],["230","Fauna","Resource","III","","0"],["231","Fauna","Resource","IV","","0"],["232","Fauna","Resource","V","","0"],["233","Fauna","Resource","VI","","0"],["234","Fauna","Resource","VII","","0"],["235","Runic","Resource","I ","","0"],["236","Runic","Resource","II","","0"],["237","Runic","Resource","III","","0"],["238","Runic","Resource","IV","","0"],["239","Runic","Resource","V","","0"],["240","Runic","Resource","VI","","0"],["241","Runic","Resource","VII","","0"],["242","Homestead","Resource","I ","","0"],["243","Homestead","Resource","II","","0"],["244","Homestead","Resource","III","","0"],["245","Homestead","Resource","IV","","0"],["246","Homestead","Resource","V","","0"],["247","Homestead","Resource","VI","","0"],["248","Homestead","Resource","VII","","0"],["249","Seastead","Resource","I ","","0"],["250","Seastead","Resource","II","","0"],["251","Seastead","Resource","III","","0"],["252","Seastead","Resource","IV","","0"],["253","Seastead","Resource","V","","0"],["254","Seastead","Resource","VI","","0"],["255","Seastead","Resource","VII","","0"],["256","Mischief","Resource","I ","","0"],["257","Mischief","Resource","II","","0"],["258","Mischief","Resource","III","","0"],["259","Mischief","Resource","IV","","0"],["260","Mischief","Resource","V","","0"],["261","Mischief","Resource","VI","","0"],["262","Mischief","Resource","VII","","0"],["263","Swiftness","Resource","I ","","0"],["264","Swiftness","Resource","II","","0"],["265","Swiftness","Resource","III","","0"],["266","Swiftness","Resource","IV","","0"],["267","Swiftness","Resource","V","","0"],["268","Swiftness","Resource","VI","","0"],["269","Swiftness","Resource","VII","","0"],["270","Mortis","Resource","I ","","0"],["271","Mortis","Resource","II","","0"],["272","Mortis","Resource","III","","0"],["273","Mortis","Resource","IV","","0"],["274","Mortis","Resource","V","","0"],["275","Mortis","Resource","VI","","0"],["276","Mortis","Resource","VII","","0"],["277","Ardougne","Diary","Easy","","0"],["278","Ardougne","Diary","Medium","","0"],["279","Ardougne","Diary","Hard","","0"],["280","Ardougne","Diary","Elite","","0"],["281","Desert","Diary","Easy","","0"],["282","Desert","Diary","Medium","","0"],["283","Desert","Diary","Hard","","0"],["284","Desert","Diary","Elite","","0"],["285","Falador","Diary","Easy","","0"],["286","Falador","Diary","Medium","","0"],["287","Falador","Diary","Hard","","0"],["288","Falador","Diary","Elite","","0"],["289","Fremennik","Diary","Easy","","0"],["290","Fremennik","Diary","Medium","","0"],["291","Fremennik","Diary","Hard","","0"],["292","Fremennik","Diary","Elite","","0"],["293","Kandarin","Diary","Easy","","0"],["294","Kandarin","Diary","Medium","","0"],["295","Kandarin","Diary","Hard","","0"],["296","Kandarin","Diary","Elite","","0"],["297","Karamja","Diary","Easy","","0"],["298","Karamja","Diary","Medium","","0"],["299","Karamja","Diary","Hard","","0"],["300","Karamja","Diary","Elite","","0"],["301","Kourend & Kebos","Diary","Easy","","0"],["302","Kourend & Kebos","Diary","Medium","","0"],["303","Kourend & Kebos","Diary","Hard","","0"],["304","Kourend & Kebos","Diary","Elite","","0"],["305","Lumbridge & Draynor","Diary","Easy","","0"],["306","Lumbridge & Draynor","Diary","Medium","","0"],["307","Lumbridge & Draynor","Diary","Hard","","0"],["308","Lumbridge & Draynor","Diary","Elite","","0"],["309","Morytania","Diary","Easy","","0"],["310","Morytania","Diary","Medium","","0"],["311","Morytania","Diary","Hard","","0"],["312","Morytania","Diary","Elite","","0"],["313","Varrock","Diary","Easy","","0"],["314","Varrock","Diary","Medium","","0"],["315","Varrock","Diary","Hard","","0"],["316","Varrock","Diary","Elite","","0"],["317","Western Provinces","Diary","Easy","","0"],["318","Western Provinces","Diary","Medium","","0"],["319","Western Provinces","Diary","Hard","","0"],["320","Western Provinces","Diary","Elite","","0"],["321","Wilderness","Diary","Easy","","0"],["322","Wilderness","Diary","Medium","","0"],["323","Wilderness","Diary","Hard","","0"],["324","Wilderness","Diary","Elite","","0"],["325","Blood Moon Rises","Quest","Grandmaster","Very long","5"],["326","Fallen from Grace","Quest","Experienced","Short","2"],["327", "A Ruff Situation", "Quest", "Novice", "Short", "1"],["328", "Crab Quest", "Quest", "Intermediate", "Short", "1"],["329", "Recipe for Disaster: Goblin Generals", "Quest", "Special", "Short", "1"], ["330", "Recipe for Disaster: Mountain Dwarf", "Quest", "Special", "Short", "1"], ["331", "Recipe for Disaster: Pirate Pete", "Quest", "Special", "Medium", "1"], ["332", "Recipe for Disaster: Lumbridge Guide", "Quest", "Special", "Short", "1"], ["333", "Recipe for Disaster: Evil Dave", "Quest", "Special", "Medium", "1"], ["334", "Recipe for Disaster: Skrach Uglogwee", "Quest", "Special", "Medium", "1"], ["335", "Recipe for Disaster: Sir Amik Varze", "Quest", "Special", "Medium", "1"], ["336", "Recipe for Disaster: King Awowogei", "Quest", "Special", "Long", "1"], ["337", "Recipe for Disaster: Culinaromancer", "Quest", "Special", "Short", "1"], ["338", "Mudfoot's Big Adventure", "Quest", "Novice", "Very Short", "1"], ["339", "The Writing's on the Wall", "Quest", "Intermediate", "Short", "1"], ["340", "The Birds and The Wasps", "Quest", "Novice", "Short", "1"], ["341", "A Shell of a Friend", "Quest", "Intermediate", "Very Short", "2"], ["342", "A New Leaf", "Quest", "Intermediate", "Short", "2"], ["343", "Rag and Bone Man III", "Quest", "Experienced", "Medium", "3"], ["344", "The Graveyard", "Quest", "Master", "Medium", "3"]]
+window.tileStack.unshift(["0", "Learning the Ropes", "Quest", "Novice", "Very short", "1"]);
 /* state.tileBoard = [ {
     id: 0,
     name: "Learning the Ropes",
@@ -143,7 +143,7 @@ const prereqs =
     },
     {
         r: 41,
-        c: [39,263]
+        c: [39,264]
     },
     {
         r: 42,
@@ -163,7 +163,7 @@ const prereqs =
     },
     {
         r: 50,
-        c: [24,22,41,42,37,205,210,221,236,260,267]
+        c: [24,22,41,42,37,205,210,221,236,260,265]
     },
     {
         r: 52,
@@ -184,11 +184,11 @@ const prereqs =
     },
     {
         r: 58,
-        c: [39,214,265]
+        c: [39,214,263]
     },
     {
         r: 59,
-        c: [42,208,263]
+        c: [42,208,266]
     },
     {
         r: 60,
@@ -216,7 +216,7 @@ const prereqs =
     },
     {
         r: 67,
-        c: [57,263]
+        c: [57,264]
     },
     {
         r: 68,
@@ -232,11 +232,11 @@ const prereqs =
     },
     {
         r: 71,
-        c: [54,3,264,270]
+        c: [54,3,263,270]
     },
     {
         r: 72,
-        c: [51,41,222,209,263]
+        c: [51,41,222,209,264]
     },
     {
         r: 73,
@@ -340,7 +340,7 @@ const prereqs =
     },
     {
         r: 98,
-        c: [16,90,242,263,207]
+        c: [16,90,242,265,207]
     },
     {
         r: 99,
@@ -364,7 +364,7 @@ const prereqs =
     },
     {
         r: 105,
-        c: [64,263]
+        c: [64,264]
     },
     {
         r: 106,
@@ -384,7 +384,7 @@ const prereqs =
     },
     {
         r: 110,
-        c: [101,242,238,256,263,207]
+        c: [101,242,238,256,264,207]
     },
     {
         r: 111,
@@ -448,7 +448,7 @@ const prereqs =
     },
     {
         r: 126,
-        c: [20,222,200,263,256]
+        c: [20,222,200,266,256]
     },
     {
         r: 127,
@@ -456,7 +456,7 @@ const prereqs =
     },
     {
         r: 128,
-        c: [114,109,57,45,1,256,263,200,228]
+        c: [114,109,57,45,1,256,266,200,228]
     },
     {
         r: 130,
@@ -480,7 +480,7 @@ const prereqs =
     },
     {
         r: 136,
-        c: [50,125,87,116,71,132,130,243,212,256,263]
+        c: [50,125,87,116,71,132,130,243,212,256,266]
     },
     {
         r: 137,
@@ -488,11 +488,11 @@ const prereqs =
     },
     {
         r: 138,
-        c: [110,209,236,221,263]
+        c: [110,209,236,221,265]
     },
     {
         r: 139,
-        c: [113,104,118,4,245,207,200,264]
+        c: [113,104,118,4,245,207,200,267]
     },
     {
         r: 140,
@@ -504,7 +504,7 @@ const prereqs =
     },
     {
         r: 143,
-        c: [89,92,18,200,207,221,228,242,256,263]
+        c: [89,92,18,200,207,221,228,242,256,268]
     },
     {
         r: 144,
@@ -512,7 +512,7 @@ const prereqs =
     },
     {
         r: 145,
-        c: [8,138,204,210,238,263]
+        c: [8,138,204,210,238,266]
     },
     {
         r: 147,
@@ -524,11 +524,11 @@ const prereqs =
     },
     {
         r: 150,
-        c: [133,134,137,140,141,210,200,223,256,263]
+        c: [133,134,137,140,141,210,200,223,256,266]
     },
     {
         r: 151,
-        c: [26,124,223,216,263,256]
+        c: [26,124,223,216,264,256]
     },
     {
         r: 152,
@@ -536,7 +536,7 @@ const prereqs =
     },
     {
         r: 153,
-        c: [117,208,263,200]
+        c: [117,208,267,200]
     },
     {
         r: 154,
@@ -548,7 +548,7 @@ const prereqs =
     },
     {
         r: 156,
-        c: [139,189,95,33,256,263,228]
+        c: [139,189,95,33,256,267,228]
     },
     {
         r: 157,
@@ -556,7 +556,7 @@ const prereqs =
     },
     {
         r: 158,
-        c: [109,37,31,266,256]
+        c: [109,37,31,265,256]
     },
     {
         r: 160,
@@ -580,15 +580,15 @@ const prereqs =
     },
     {
         r: 165,
-        c: [160,158,32,125,96,88,152,79,55,87,239,225,261,263,228,200]
+        c: [160,158,32,125,96,88,152,79,55,87,239,225,261,267,228,200]
     },
     {
         r: 166,
-        c: [161,207,256,263]
+        c: [161,207,256,265]
     },
     {
         r: 167,
-        c: [159,256,263]
+        c: [159,256,264]
     },
     {
         r: 168,
@@ -600,7 +600,7 @@ const prereqs =
     },
     {
         r: 170,
-        c: [160,67,207,256,263]
+        c: [160,67,207,256,267]
     },
     {
         r: 171,
@@ -676,7 +676,7 @@ const prereqs =
     },
     {
         r: 336,
-        c: [100,65,263]
+        c: [100,65,265]
     },
     {
         r: 337,                            // RfD: Culinaromancer
@@ -704,7 +704,11 @@ const prereqs =
     },
     {
         r: 343,
-        c: [131,17,121,160,120,102]        // Most recent quest:   Rag and Bone Man III (11/18/26)
+        c: [131,17,121,160,120,102]
+    },
+    {
+        r: 344,
+        c: [144,123,174,249,203]           // Most recent quest:   The Graveyard (11/28/26)
     },
     {                                      // Beginning of miniquests
         r: 181,
@@ -768,7 +772,7 @@ const prereqs =
     },
     {
         r: 278,
-        c: [277,99,223,266,238,35,114,96,214,258,120,42,99]
+        c: [277,99,223,264,238,35,114,96,214,258,120,42,99]
     },
     {
         r: 279,
@@ -780,7 +784,7 @@ const prereqs =
     },
     {
         r: 281,                     
-        c: [78,229,207,256]
+        c: [78,228,207,256]
     },
     {
         r: 282,
@@ -796,11 +800,11 @@ const prereqs =
     },
     {
         r: 285,                     
-        c: [14,11,242,265,207]
+        c: [14,11,242,263,207]
     },
     {
         r: 286,
-        c: [238,223,198,267,258,83,210,202]
+        c: [238,223,198,265,258,83,210,202]
     },
     {
         r: 287,
@@ -812,7 +816,7 @@ const prereqs =
     },
     {
         r: 289,                     
-        c: [62,82,57,231,208,256,201,119]
+        c: [62,82,57,229,208,256,201,119]
     },
     {
         r: 290,
@@ -828,11 +832,11 @@ const prereqs =
     },
     {
         r: 293,                     
-        c: [53,215,223,265]
+        c: [53,215,223,263]
     },
     {
         r: 294,
-        c: [293,266,224,215,238,203,53,259,209,99]
+        c: [293,264,224,215,238,203,53,259,209,99]
     },
     {
         r: 295,
@@ -844,11 +848,11 @@ const prereqs =
     },
     {
         r: 297,
-        c: [223,210,264,214]
+        c: [223,210,263,214]
     },
     {
         r: 298,
-        c: [297,41,39,202,219,40,222,231,263,210]
+        c: [297,41,39,202,219,40,222,231,265,210]
     },
     {
         r: 299,
@@ -864,7 +868,7 @@ const prereqs =
     },
     {
         r: 302,
-        c: [301,99,134,137,140,141,133,210,221,242,217,264,204,115,231,203]
+        c: [301,99,134,137,140,141,133,210,221,242,217,265,204,115,231,203]
     },
     {
         r: 303,
@@ -884,7 +888,7 @@ const prereqs =
     },
     {
         r: 307,
-        c: [306,238,19,267,200,79,124,337,225]
+        c: [306,238,19,265,200,79,124,337,225]
     },
     {
         r: 308,
@@ -900,7 +904,7 @@ const prereqs =
     },
     {
         r: 311,
-        c: [310,77,208,247,240,262,224,203,98,101,55,127,210,66]
+        c: [310,77,208,247,240,224,203,98,101,55,127,210,66,269]
     },
     {
         r: 312,
@@ -908,7 +912,7 @@ const prereqs =
     },
     {
         r: 313,                     
-        c: [51,208,242,265,200,237,215,256]
+        c: [51,208,242,263,200,237,215,256]
     },
     {
         r: 314,
@@ -916,7 +920,7 @@ const prereqs =
     },
     {
         r: 315,
-        c: [314,228,77,238,204,242,225,268]
+        c: [314,228,77,238,204,242,225,266]
     },
     {
         r: 316,
@@ -924,11 +928,11 @@ const prereqs =
     },
     {
         r: 317,                     
-        c: [51,52,230,208,201]
+        c: [51,52,229,208,201]
     },
     {
         r: 318,
-        c: [317,31,40,263,202,230,215,52,115,109,210]
+        c: [317,31,40,264,202,230,215,52,115,109,210]
     },
     {
         r: 319,
@@ -936,19 +940,19 @@ const prereqs =
     },
     {
         r: 320,
-        c: [319,205,226,264,42,52,262]
+        c: [319,205,226,269,42,52,262]
     },
     {
         r: 321,                                        
-        c: [186,237,264,208,186]
+        c: [186,237,263,208,186]
     },
     {
         r: 322,
-        c: [321,210,268,236]
+        c: [321,210,267,236]
     },
     {
         r: 323,
-        c: [322,239,236,233,212,264,217] 
+        c: [322,239,236,233,212,267,217] 
     },
     {
         r: 324,
@@ -1872,7 +1876,7 @@ window.resourceTileData = [
                 "Scarred"
             ],
             [
-                "Areanas",
+                "Arenas",
                 "",
                 "",
                 "",
@@ -2051,12 +2055,12 @@ window.resourceTileData = [
             ],
             [
                 "Regular courses",
-                "Gnome Stronghold, Shayzien I",
+                "Gnome Stronghold, Shayzien",
                 "Barbarian",
-                "Penguin, Shayzien II",
+                "Penguin, Shayzien (advanced)",
                 "Ape Atoll, Colossal Wyrm",
-                "Colossal Wyrm II",
                 "Wilderness",
+                "Prison of Ræun",
                 "Prifddnas"
             ],
             [
